@@ -1,0 +1,4 @@
+@import url("https://cdn.simplecss.org/simple.min.css");
+
+nav a { margin-right: 15px; font-weight: bold; }
+img { border-radius: 8px; max-width: 250px; }
